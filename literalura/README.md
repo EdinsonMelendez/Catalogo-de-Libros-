@@ -35,16 +35,21 @@ Gutendex API
 📦 Instalación y configuración
 
 1️⃣ Clonar el repositorio
-git clone https://github.com/tuusuario/literalura.git
+git clone https://github.com/EdinsonMelendez/Catalogo-de-Libros-.git
+
 cd literalura
 
 2️⃣ Configurar la base de datos
 En el archivo application.properties:
 
 spring.datasource.url=jdbc:postgresql://localhost:5432/literalura
+
 spring.datasource.username=literalura_user
+
 spring.datasource.password=root
+
 spring.jpa.hibernate.ddl-auto=update
+
 
 3️⃣ Compilar y ejecutar
 
